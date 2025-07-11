@@ -1,8 +1,8 @@
-# Islamic LLM Evaluation Project
+# Theology LLM Evaluation Project
 
 ## Overview
 
-The **Islamic LLM Evaluation Project** benchmarks AI language models on **Islamic knowledge, ethics, and bias detection**. Using `lm-evaluation-harness`, we test models across structured Islamic Q&A, ethical reasoning, and source reliability. Results are compiled into a **leaderboard** deployed on Hugging Face Spaces.
+The **Theology LLM Evaluation Project** benchmarks AI language models on **Islamic knowledge, ethics, and bias detection**. Using `lm-evaluation-harness`, we test models across structured Islamic Q&A, ethical reasoning, and source reliability. Results are compiled into a **leaderboard** deployed on Hugging Face Spaces.
 
 ---
 
