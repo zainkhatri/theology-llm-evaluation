@@ -1,0 +1,5 @@
+BasedOnStyle: Google
+PointerAlignment: Left
+SortIncludes: Never
+AllowShortBlocksOnASingleLine: Empty
+AllowShortFunctionsOnASingleLine: Empty

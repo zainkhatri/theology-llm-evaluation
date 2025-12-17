@@ -1,0 +1,30 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "AtmoSense_V3",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "AtmoSense_V3",
+                "resourceId": "/AtmoSense_V3"
+            },
+            "debuggerSettings": {
+                "targetConfigs/MSPM0L1305.ccxml": {
+                    "Texas Instruments XDS110 USB Debug Probe/CORTEX_M0P": {
+                        "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+                    }
+                }
+            }
+        },
+        {
+            "name": "empty_mspm0l1305_nortos_ticlang",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "empty_mspm0l1305_nortos_ticlang",
+                "resourceId": "/empty_mspm0l1305_nortos_ticlang"
+            }
+        }
+    ]
+}

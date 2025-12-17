@@ -1,0 +1,36 @@
+{
+  "folders": [
+    {
+      "path": ""
+    },
+    {
+      "path": "file:///c%3A/Users/Albert/workspace_ccstheia/adc12_14bit_resolution_LP_MSPM0L1306_nortos_ticlang"
+    },
+    {
+      "path": "file:///c%3A/Users/Albert/workspace_ccstheia/empty_mspm0l1305_nortos_ticlang"
+    }
+  ],
+  "settings": {
+    "[c]": {
+      "editor.defaultFormatter": "xaver.clang-format"
+    },
+    "[cpp]": {
+      "editor.defaultFormatter": "xaver.clang-format"
+    },
+    "editor.mouseWheelZoom": false
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "atmosense_test",
+        "type": "ccs-debug",
+        "request": "launch",
+        "projectInfo": {
+          "name": "atmosense_test",
+          "resourceId": "/atmosense_test"
+        }
+      }
+    ]
+  }
+}

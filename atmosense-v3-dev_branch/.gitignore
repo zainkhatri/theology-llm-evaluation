@@ -1,0 +1,10 @@
+**/*.o
+**/*.out
+**/*.d
+**/*.map
+**/*.hex
+Debug/
+*.swp
+*.~
+**/*.idx
+AS_V3.theia-workspace
